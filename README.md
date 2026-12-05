@@ -74,8 +74,8 @@ Gosto de aprender colocando a mão na massa: desenvolvendo APIs, criando interfa
 ## 📈 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ScarMeireles&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&locale=pt-br&rank_icon=github" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ScarMeireles&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ScarMeireles&theme=tokyonight" alt="GitHub Stats"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ScarMeireles&theme=tokyonight" alt="Linguagens mais usadas"/>
 </p>
 
 <p align="center">
@@ -83,7 +83,7 @@ Gosto de aprender colocando a mão na massa: desenvolvendo APIs, criando interfa
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ScarMeireles&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de contribuições"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ScarMeireles&theme=tokyonight" alt="Gráfico de contribuições"/>
 </p>
 
 ---
