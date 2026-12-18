@@ -73,16 +73,6 @@ Trabalho principalmente com **C#, .NET e Angular**, da modelagem do banco e cons
 
 ---
 
-## Ouvindo no Spotify
-
-<p align="center">
-  <a href="https://open.spotify.com/user/312flpmdzlmvlmenpscivyv2277i">
-    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=312flpmdzlmvlmenpscivyv2277i&theme=tokyonight&count=5&width=500&unique=1" alt="Músicas ouvidas recentemente no Spotify"/>
-  </a>
-</p>
-
----
-
 ## Estatísticas
 
 <p align="center">
@@ -102,3 +92,14 @@ Trabalho principalmente com **C#, .NET e Angular**, da modelagem do banco e cons
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:5b3cc4,100:1a1b27&height=120&section=footer" alt="Rodapé"/>
 </p>
+
+
+## Ouvindo no Spotify
+
+<p align="center">
+  <a href="https://open.spotify.com/user/312flpmdzlmvlmenpscivyv2277i">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=312flpmdzlmvlmenpscivyv2277i&theme=tokyonight&count=5&width=500&unique=1" alt="Músicas ouvidas recentemente no Spotify"/>
+  </a>
+</p>
+
+---
